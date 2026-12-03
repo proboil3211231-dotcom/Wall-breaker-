@@ -7,11 +7,12 @@ Built with [three.js](https://threejs.org/) in a single `index.html` file. No bu
 ## Features
 
 - Open world: walled town, forests, hills, and a 50 m wall you can climb and swing from
-- Dual grapple hooks that attach to buildings, trees, the wall, and Titans, with a gas meter
+- Dual grapple hooks with rope-swing physics, aim assist, and a reticle that lights up when you can hook
 - Combat: slash the glowing nape from behind for a one-hit kill; body hits only chip health
 - Missions: Titan hunt, supply run, wall-breach raid, and a colossal boss. They loop with scaling difficulty
 - Titan serum: earned from missions, raids, and kill milestones. Press `T` to transform for 45 seconds
 - RPG progression: levels, XP, more HP, gas, and damage
+- Fluffy swaying trees, falling and wind-blown leaves, flying birds, and fully animated hands, fingers and limbs
 - Minimap, mission tracker, and touch controls for phones
 
 ## Controls
